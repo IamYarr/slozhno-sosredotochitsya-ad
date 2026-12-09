@@ -84,9 +84,12 @@
 /* Декоративная подложка заголовков */
 
 .title-decor {
-  padding: 0 10px;
+  padding: 0 10px 0 0;
   background-color: var(--accent-color);
   color: var(--background-color);
+  font-size: var(--font-size-text);
+  line-height: var(--line-height-text);
+  font-weight: 700;
 }
 
 /* Секции */
@@ -133,6 +136,8 @@
 
 .card__title_thin {
   font-weight: 400;
+  /* у тонких заголовков советов подложка остаётся как была */
+  padding: 0 10px;
 }
 
 .card__advice-title {
@@ -356,6 +361,7 @@
     grid-template-columns: 1fr;
   }
 
+  .header__title,
   .footer__title {
     font-size: var(--font-size-title-tablet);
   }

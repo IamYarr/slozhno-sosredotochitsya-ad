@@ -379,6 +379,10 @@
   .footer__title {
     font-size: var(--font-size-title-tablet);
   }
+
+  .header__title {
+    margin-inline-start: calc(-1 * var(--header-padding));
+  }
 }
 
 @media (width >= 1024px) {

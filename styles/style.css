@@ -118,6 +118,10 @@
   color: var(--background-color);
 }
 
+.section:nth-of-type(4) {
+  gap: 10px;
+}
+
 .section__cards {
   display: grid;
   gap: 20px;
@@ -136,8 +140,6 @@
 
 .card__title_thin {
   font-weight: 400;
-  /* у тонких заголовков советов подложка остаётся как была */
-  padding: 0 10px;
 }
 
 .card__advice-title {

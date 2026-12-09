@@ -356,6 +356,10 @@
     grid-template-columns: 1fr;
   }
 
+  .section:nth-of-type(4) {
+    gap: 20px;
+  }
+
   .section__title {
     max-inline-size: 236px;
   }

@@ -103,7 +103,7 @@
 .section {
   position: relative;
   display: grid;
-  gap: 28px;
+  gap: 20px;
 }
 
 .section__title {

@@ -204,6 +204,7 @@
       'sunset sunset icecream'
       'tape books icecream'
       'tape street street';
+    gap: 20px;
   }
 
   .gallery__image {

@@ -144,7 +144,7 @@
   font-size: var(--font-size-text);
   line-height: var(--line-height-text);
   font-weight: 700;
-  margin-block-end: 10px;
+  margin-block-end: 0;
 }
 
 .card__paragraph {
@@ -333,7 +333,7 @@
   }
 
   .content {
-    gap: 50px;
+    gap: 80px;
     padding-block: 60px;
   }
 

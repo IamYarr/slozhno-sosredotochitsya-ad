@@ -90,6 +90,7 @@
   font-size: var(--font-size-text);
   line-height: var(--line-height-text);
   font-weight: 700;
+  letter-spacing: 0;
 }
 
 /* Секции */
@@ -122,6 +123,10 @@
   gap: 10px;
 }
 
+.section:nth-of-type(4) .section__title {
+  max-inline-size: none;
+}
+
 .section__cards {
   display: grid;
   gap: 20px;
@@ -130,6 +135,7 @@
 .card {
   display: grid;
   gap: 10px;
+  align-content: start;
 }
 
 .card__title {

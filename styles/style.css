@@ -96,7 +96,7 @@
 
 .content {
   display: grid;
-  gap: 60px;
+  gap: 50px;
   padding: 40px var(--content-padding);
 }
 
@@ -333,7 +333,7 @@
   }
 
   .content {
-    gap: 80px;
+    gap: 50px;
     padding-block: 60px;
   }
 
